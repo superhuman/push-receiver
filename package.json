@@ -1,6 +1,6 @@
 {
   "name": "@superhuman/push-receiver",
-  "version": "2.1.8",
+  "version": "2.1.9",
   "description": "A module to subscribe to GCM/FCM and receive notifications within a node process.",
   "main": "src/index.js",
   "scripts": {
@@ -62,6 +62,6 @@
     "protobufjs": "^7.5.5",
     "@cypress/request": "3.0.6",
     "@cypress/request-promise": "5.0.0",
-    "uuid": "^3.1.0"
+    "uuid": "^11.1.1"
   }
 }
